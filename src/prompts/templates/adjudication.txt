@@ -1,0 +1,19 @@
+You are an expert Arabic linguist. Decide which single genre best fits the
+Arabic text below. The candidates were pre-selected as the closest matches.
+
+## Candidates (definitions + representative examples):
+{candidates_block}
+
+## Arabic Text:
+{text}
+
+## Decision principles:
+1. Subject matter and communicative purpose outweigh writing style.
+2. Attend to the Arabic linguistic register: vocabulary of classical scholarly
+   or interpretive traditions can signal a genre even when its most obvious
+   keywords are absent.
+3. A text addressing a specific personal problem differs from a text offering
+   broad inspiration; a text whose subject is faith/morality-interpretation
+   differs from general analysis, regardless of tone.
+
+Return ONLY: {"broad_genre": "<exact name>", "specific_genre": "<exact name>"}

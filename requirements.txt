@@ -1,0 +1,10 @@
+# SynAnchor — pinned dependencies for the final submitted system.
+# Anchor generation and adjudication use the OpenAI API (set OPENAI_API_KEY).
+sentence-transformers==5.6.0   # BGE-M3 embeddings (pulls in torch, transformers)
+openai==2.46.0                 # GPT-4o anchor generation + GPT-5 adjudication
+numpy==2.5.1
+PyYAML==6.0.3
+python-dotenv==1.2.2
+# torch is installed transitively by sentence-transformers; pin if you need a
+# specific build:
+# torch==2.13.0
