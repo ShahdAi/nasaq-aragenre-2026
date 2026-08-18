@@ -1,0 +1,552 @@
+[
+  {
+    "id": "dev_000001",
+    "broad_genre": "Legal",
+    "specific_genre": "Diplomatic Communication"
+  },
+  {
+    "id": "dev_000002",
+    "broad_genre": "Legal",
+    "specific_genre": "Diplomatic Communication"
+  },
+  {
+    "id": "dev_000003",
+    "broad_genre": "Legal",
+    "specific_genre": "Diplomatic Communication"
+  },
+  {
+    "id": "dev_000004",
+    "broad_genre": "Legal",
+    "specific_genre": "Diplomatic Communication"
+  },
+  {
+    "id": "dev_000005",
+    "broad_genre": "Legal",
+    "specific_genre": "Diplomatic Communication"
+  },
+  {
+    "id": "dev_000006",
+    "broad_genre": "Legal",
+    "specific_genre": "Diplomatic Communication"
+  },
+  {
+    "id": "dev_000007",
+    "broad_genre": "Legal",
+    "specific_genre": "Diplomatic Communication"
+  },
+  {
+    "id": "dev_000008",
+    "broad_genre": "Legal",
+    "specific_genre": "Diplomatic Communication"
+  },
+  {
+    "id": "dev_000009",
+    "broad_genre": "Legal",
+    "specific_genre": "Diplomatic Communication"
+  },
+  {
+    "id": "dev_000010",
+    "broad_genre": "Legal",
+    "specific_genre": "Diplomatic Communication"
+  },
+  {
+    "id": "dev_000011",
+    "broad_genre": "Legal",
+    "specific_genre": "Diplomatic Communication"
+  },
+  {
+    "id": "dev_000012",
+    "broad_genre": "Legal",
+    "specific_genre": "Diplomatic Communication"
+  },
+  {
+    "id": "dev_000013",
+    "broad_genre": "Legal",
+    "specific_genre": "Diplomatic Communication"
+  },
+  {
+    "id": "dev_000014",
+    "broad_genre": "Legal",
+    "specific_genre": "Diplomatic Communication"
+  },
+  {
+    "id": "dev_000015",
+    "broad_genre": "Legal",
+    "specific_genre": "Diplomatic Communication"
+  },
+  {
+    "id": "dev_000016",
+    "broad_genre": "Legal",
+    "specific_genre": "Diplomatic Communication"
+  },
+  {
+    "id": "dev_000017",
+    "broad_genre": "Legal",
+    "specific_genre": "Diplomatic Communication"
+  },
+  {
+    "id": "dev_000018",
+    "broad_genre": "Legal",
+    "specific_genre": "Diplomatic Communication"
+  },
+  {
+    "id": "dev_000019",
+    "broad_genre": "Legal",
+    "specific_genre": "Diplomatic Communication"
+  },
+  {
+    "id": "dev_000020",
+    "broad_genre": "Legal",
+    "specific_genre": "Diplomatic Communication"
+  },
+  {
+    "id": "dev_000021",
+    "broad_genre": "Interactive",
+    "specific_genre": "Advice Columns"
+  },
+  {
+    "id": "dev_000022",
+    "broad_genre": "Interactive",
+    "specific_genre": "Advice Columns"
+  },
+  {
+    "id": "dev_000023",
+    "broad_genre": "Interactive",
+    "specific_genre": "Advice Columns"
+  },
+  {
+    "id": "dev_000024",
+    "broad_genre": "Interactive",
+    "specific_genre": "Advice Columns"
+  },
+  {
+    "id": "dev_000025",
+    "broad_genre": "Interactive",
+    "specific_genre": "Advice Columns"
+  },
+  {
+    "id": "dev_000026",
+    "broad_genre": "Interactive",
+    "specific_genre": "Advice Columns"
+  },
+  {
+    "id": "dev_000027",
+    "broad_genre": "Interactive",
+    "specific_genre": "Advice Columns"
+  },
+  {
+    "id": "dev_000028",
+    "broad_genre": "Interactive",
+    "specific_genre": "Advice Columns"
+  },
+  {
+    "id": "dev_000029",
+    "broad_genre": "Interactive",
+    "specific_genre": "Advice Columns"
+  },
+  {
+    "id": "dev_000030",
+    "broad_genre": "Interactive",
+    "specific_genre": "Advice Columns"
+  },
+  {
+    "id": "dev_000031",
+    "broad_genre": "Interactive",
+    "specific_genre": "Advice Columns"
+  },
+  {
+    "id": "dev_000032",
+    "broad_genre": "Interactive",
+    "specific_genre": "Advice Columns"
+  },
+  {
+    "id": "dev_000033",
+    "broad_genre": "Interactive",
+    "specific_genre": "Advice Columns"
+  },
+  {
+    "id": "dev_000034",
+    "broad_genre": "Interactive",
+    "specific_genre": "Advice Columns"
+  },
+  {
+    "id": "dev_000035",
+    "broad_genre": "Interactive",
+    "specific_genre": "Advice Columns"
+  },
+  {
+    "id": "dev_000036",
+    "broad_genre": "Interactive",
+    "specific_genre": "Advice Columns"
+  },
+  {
+    "id": "dev_000037",
+    "broad_genre": "Interactive",
+    "specific_genre": "Advice Columns"
+  },
+  {
+    "id": "dev_000038",
+    "broad_genre": "Interactive",
+    "specific_genre": "Advice Columns"
+  },
+  {
+    "id": "dev_000039",
+    "broad_genre": "Interactive",
+    "specific_genre": "Advice Columns"
+  },
+  {
+    "id": "dev_000040",
+    "broad_genre": "Interactive",
+    "specific_genre": "Advice Columns"
+  },
+  {
+    "id": "dev_000041",
+    "broad_genre": "Informative",
+    "specific_genre": "Analytical Reports"
+  },
+  {
+    "id": "dev_000042",
+    "broad_genre": "Informative",
+    "specific_genre": "Analytical Reports"
+  },
+  {
+    "id": "dev_000043",
+    "broad_genre": "Informative",
+    "specific_genre": "Analytical Reports"
+  },
+  {
+    "id": "dev_000044",
+    "broad_genre": "Informative",
+    "specific_genre": "Analytical Reports"
+  },
+  {
+    "id": "dev_000045",
+    "broad_genre": "Informative",
+    "specific_genre": "Analytical Reports"
+  },
+  {
+    "id": "dev_000046",
+    "broad_genre": "Informative",
+    "specific_genre": "Analytical Reports"
+  },
+  {
+    "id": "dev_000047",
+    "broad_genre": "Informative",
+    "specific_genre": "Analytical Reports"
+  },
+  {
+    "id": "dev_000048",
+    "broad_genre": "Informative",
+    "specific_genre": "Analytical Reports"
+  },
+  {
+    "id": "dev_000049",
+    "broad_genre": "Informative",
+    "specific_genre": "Analytical Reports"
+  },
+  {
+    "id": "dev_000050",
+    "broad_genre": "Informative",
+    "specific_genre": "Analytical Reports"
+  },
+  {
+    "id": "dev_000051",
+    "broad_genre": "Informative",
+    "specific_genre": "Analytical Reports"
+  },
+  {
+    "id": "dev_000052",
+    "broad_genre": "Informative",
+    "specific_genre": "Analytical Reports"
+  },
+  {
+    "id": "dev_000053",
+    "broad_genre": "Informative",
+    "specific_genre": "Analytical Reports"
+  },
+  {
+    "id": "dev_000054",
+    "broad_genre": "Informative",
+    "specific_genre": "Analytical Reports"
+  },
+  {
+    "id": "dev_000055",
+    "broad_genre": "Informative",
+    "specific_genre": "Analytical Reports"
+  },
+  {
+    "id": "dev_000056",
+    "broad_genre": "Informative",
+    "specific_genre": "Analytical Reports"
+  },
+  {
+    "id": "dev_000057",
+    "broad_genre": "Informative",
+    "specific_genre": "Analytical Reports"
+  },
+  {
+    "id": "dev_000058",
+    "broad_genre": "Informative",
+    "specific_genre": "Analytical Reports"
+  },
+  {
+    "id": "dev_000059",
+    "broad_genre": "Informative",
+    "specific_genre": "Analytical Reports"
+  },
+  {
+    "id": "dev_000060",
+    "broad_genre": "Informative",
+    "specific_genre": "Analytical Reports"
+  },
+  {
+    "id": "dev_000061",
+    "broad_genre": "Creative",
+    "specific_genre": "Motivational Writing"
+  },
+  {
+    "id": "dev_000062",
+    "broad_genre": "Creative",
+    "specific_genre": "Motivational Writing"
+  },
+  {
+    "id": "dev_000063",
+    "broad_genre": "Creative",
+    "specific_genre": "Motivational Writing"
+  },
+  {
+    "id": "dev_000064",
+    "broad_genre": "Creative",
+    "specific_genre": "Motivational Writing"
+  },
+  {
+    "id": "dev_000065",
+    "broad_genre": "Creative",
+    "specific_genre": "Motivational Writing"
+  },
+  {
+    "id": "dev_000066",
+    "broad_genre": "Creative",
+    "specific_genre": "Motivational Writing"
+  },
+  {
+    "id": "dev_000067",
+    "broad_genre": "Creative",
+    "specific_genre": "Motivational Writing"
+  },
+  {
+    "id": "dev_000068",
+    "broad_genre": "Creative",
+    "specific_genre": "Motivational Writing"
+  },
+  {
+    "id": "dev_000069",
+    "broad_genre": "Creative",
+    "specific_genre": "Motivational Writing"
+  },
+  {
+    "id": "dev_000070",
+    "broad_genre": "Creative",
+    "specific_genre": "Motivational Writing"
+  },
+  {
+    "id": "dev_000071",
+    "broad_genre": "Creative",
+    "specific_genre": "Motivational Writing"
+  },
+  {
+    "id": "dev_000072",
+    "broad_genre": "Creative",
+    "specific_genre": "Motivational Writing"
+  },
+  {
+    "id": "dev_000073",
+    "broad_genre": "Creative",
+    "specific_genre": "Motivational Writing"
+  },
+  {
+    "id": "dev_000074",
+    "broad_genre": "Creative",
+    "specific_genre": "Motivational Writing"
+  },
+  {
+    "id": "dev_000075",
+    "broad_genre": "Creative",
+    "specific_genre": "Motivational Writing"
+  },
+  {
+    "id": "dev_000076",
+    "broad_genre": "Creative",
+    "specific_genre": "Motivational Writing"
+  },
+  {
+    "id": "dev_000077",
+    "broad_genre": "Creative",
+    "specific_genre": "Motivational Writing"
+  },
+  {
+    "id": "dev_000078",
+    "broad_genre": "Creative",
+    "specific_genre": "Motivational Writing"
+  },
+  {
+    "id": "dev_000079",
+    "broad_genre": "Creative",
+    "specific_genre": "Motivational Writing"
+  },
+  {
+    "id": "dev_000080",
+    "broad_genre": "Creative",
+    "specific_genre": "Motivational Writing"
+  },
+  {
+    "id": "dev_000081",
+    "broad_genre": "Learning",
+    "specific_genre": "Educational Explanations"
+  },
+  {
+    "id": "dev_000082",
+    "broad_genre": "Learning",
+    "specific_genre": "Educational Explanations"
+  },
+  {
+    "id": "dev_000083",
+    "broad_genre": "Learning",
+    "specific_genre": "Educational Explanations"
+  },
+  {
+    "id": "dev_000084",
+    "broad_genre": "Learning",
+    "specific_genre": "Educational Explanations"
+  },
+  {
+    "id": "dev_000085",
+    "broad_genre": "Learning",
+    "specific_genre": "Educational Explanations"
+  },
+  {
+    "id": "dev_000086",
+    "broad_genre": "Learning",
+    "specific_genre": "Educational Explanations"
+  },
+  {
+    "id": "dev_000087",
+    "broad_genre": "Learning",
+    "specific_genre": "Educational Explanations"
+  },
+  {
+    "id": "dev_000088",
+    "broad_genre": "Learning",
+    "specific_genre": "Educational Explanations"
+  },
+  {
+    "id": "dev_000089",
+    "broad_genre": "Learning",
+    "specific_genre": "Educational Explanations"
+  },
+  {
+    "id": "dev_000090",
+    "broad_genre": "Learning",
+    "specific_genre": "Educational Explanations"
+  },
+  {
+    "id": "dev_000091",
+    "broad_genre": "Religious",
+    "specific_genre": "Religious Commentary"
+  },
+  {
+    "id": "dev_000092",
+    "broad_genre": "Religious",
+    "specific_genre": "Religious Commentary"
+  },
+  {
+    "id": "dev_000093",
+    "broad_genre": "Religious",
+    "specific_genre": "Religious Commentary"
+  },
+  {
+    "id": "dev_000094",
+    "broad_genre": "Religious",
+    "specific_genre": "Religious Commentary"
+  },
+  {
+    "id": "dev_000095",
+    "broad_genre": "Religious",
+    "specific_genre": "Religious Commentary"
+  },
+  {
+    "id": "dev_000096",
+    "broad_genre": "Religious",
+    "specific_genre": "Religious Commentary"
+  },
+  {
+    "id": "dev_000097",
+    "broad_genre": "Religious",
+    "specific_genre": "Religious Commentary"
+  },
+  {
+    "id": "dev_000098",
+    "broad_genre": "Religious",
+    "specific_genre": "Religious Commentary"
+  },
+  {
+    "id": "dev_000099",
+    "broad_genre": "Religious",
+    "specific_genre": "Religious Commentary"
+  },
+  {
+    "id": "dev_000100",
+    "broad_genre": "Religious",
+    "specific_genre": "Religious Commentary"
+  },
+  {
+    "id": "dev_000101",
+    "broad_genre": "Religious",
+    "specific_genre": "Religious Commentary"
+  },
+  {
+    "id": "dev_000102",
+    "broad_genre": "Religious",
+    "specific_genre": "Religious Commentary"
+  },
+  {
+    "id": "dev_000103",
+    "broad_genre": "Religious",
+    "specific_genre": "Religious Commentary"
+  },
+  {
+    "id": "dev_000104",
+    "broad_genre": "Religious",
+    "specific_genre": "Religious Commentary"
+  },
+  {
+    "id": "dev_000105",
+    "broad_genre": "Religious",
+    "specific_genre": "Religious Commentary"
+  },
+  {
+    "id": "dev_000106",
+    "broad_genre": "Religious",
+    "specific_genre": "Religious Commentary"
+  },
+  {
+    "id": "dev_000107",
+    "broad_genre": "Religious",
+    "specific_genre": "Religious Commentary"
+  },
+  {
+    "id": "dev_000108",
+    "broad_genre": "Religious",
+    "specific_genre": "Religious Commentary"
+  },
+  {
+    "id": "dev_000109",
+    "broad_genre": "Religious",
+    "specific_genre": "Religious Commentary"
+  },
+  {
+    "id": "dev_000110",
+    "broad_genre": "Religious",
+    "specific_genre": "Religious Commentary"
+  }
+]

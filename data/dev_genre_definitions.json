@@ -1,0 +1,38 @@
+[
+  {
+    "broad_genre": "Creative",
+    "broad_genre_definition": "Expressive, reflective, or artistic writing emphasising personal voice, emotional expression, storytelling, imagination, persuasion, or stylistic creativity.",
+    "specific_genre": "Motivational Writing",
+    "specific_genre_definition": "Expressive or reflective writing intended to inspire, emotionally encourage, guide, or persuade readers through personal reflection, motivational rhetoric, or self-improvement themes."
+  },
+  {
+    "broad_genre": "Informative",
+    "broad_genre_definition": "Primarily factual, descriptive, or analytical communication intended to inform, explain, analyse, report, or discuss information, events, observations, or social phenomena.",
+    "specific_genre": "Analytical Reports",
+    "specific_genre_definition": "Structured analytical writing discussing trends, statistics, developments, policies, or evidence-based observations using factual interpretation, quantitative information, or comparative analysis."
+  },
+  {
+    "broad_genre": "Interactive",
+    "broad_genre_definition": "Conversational or socially oriented communication involving discussion, advice, opinions, questions, reactions, or interpersonal exchange, often written in an informal style.",
+    "specific_genre": "Advice Columns",
+    "specific_genre_definition": "Texts where individuals seek or provide practical, emotional, psychological, social, or moral advice regarding personal experiences or everyday situations."
+  },
+  {
+    "broad_genre": "Learning",
+    "broad_genre_definition": "Explanatory, instructional, or educational communication intended to teach, clarify, guide, demonstrate, or improve understanding of practical, academic, technical, or conceptual topics.",
+    "specific_genre": "Educational Explanations",
+    "specific_genre_definition": "Explanatory educational texts written to help learners understand academic, scientific, technical, mathematical, or conceptual topics through clarification, examples, definitions, formulas, or structured reasoning."
+  },
+  {
+    "broad_genre": "Legal",
+    "broad_genre_definition": "Formal legal, governmental, diplomatic, administrative, or institutional communication intended to announce decisions, regulations, agreements, obligations, policies, or coordinated positions.",
+    "specific_genre": "Diplomatic Communication",
+    "specific_genre_definition": "Official communication concerning international relations, negotiations, cooperation, agreements, or political coordination between states, organisations, or diplomatic representatives."
+  },
+  {
+    "broad_genre": "Religious",
+    "broad_genre_definition": "Religious or spiritually oriented communication discussing beliefs, moral lessons, interpretation, guidance, ethics, worship, or religious understanding within a faith-related context.",
+    "specific_genre": "Religious Commentary",
+    "specific_genre_definition": "Reflective or explanatory religious writing discussing moral lessons, spiritual guidance, interpretation, ethical values, or religious understanding in a descriptive or advisory manner."
+  }
+]
