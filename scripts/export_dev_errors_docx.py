@@ -12,14 +12,28 @@ from docx.oxml.ns import qn
 sys.path.insert(0, str(Path(__file__).parent.parent))
 
 
+from docx.oxml import OxmlElement
+
+
+def set_paragraph_rtl(paragraph):
+    p_pr = paragraph._element.get_or_add_pPr()
+    bidi = OxmlElement("w:bidi")
+    bidi.set(qn("w:val"), "1")
+    p_pr.append(bidi)
+
+
 def set_cell_rtl(cell, text: str, bold: bool = False, size: int = 11):
     cell.text = ""
     p = cell.paragraphs[0]
     p.alignment = WD_ALIGN_PARAGRAPH.RIGHT
+    set_paragraph_rtl(p)
     run = p.add_run(text)
     run.bold = bold
     run.font.size = Pt(size)
     run.font.name = "Arial"
+    run._element.rPr.rFonts.set(qn("w:ascii"), "Arial")
+    run._element.rPr.rFonts.set(qn("w:hAnsi"), "Arial")
+    run._element.rPr.rFonts.set(qn("w:cs"), "Arial")
     run._element.rPr.rFonts.set(qn("w:eastAsia"), "Arial")
 
 
@@ -41,6 +55,7 @@ def main():
             })
 
     out = root / "outputs/dev_errors_table.docx"
+    out_alt = root / "outputs/جدول_أخطاء_dev.docx"
     out.parent.mkdir(parents=True, exist_ok=True)
 
     doc = Document()
@@ -91,7 +106,9 @@ def main():
     n_run.font.name = "Arial"
 
     doc.save(out)
+    doc.save(out_alt)
     print(f"Saved -> {out}")
+    print(f"Saved -> {out_alt}")
 
 
 if __name__ == "__main__":
