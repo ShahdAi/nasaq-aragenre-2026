@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3F5A74"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5c6672"/>
+    </marker>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="1.2" stdDeviation="1.8" flood-color="#1e232d" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <!-- background -->
+  <rect x="0" y="0" width="1200" height="420" fill="#ffffff"/>
+
+  <!-- title -->
+  <text x="600" y="28" text-anchor="middle" font-size="14" fill="#22272e" font-weight="700">SynAnchor: Definition-Guided Arabic Genre Classification Pipeline</text>
+
+  <!-- ===== MAIN PIPELINE (y=70..190) ===== -->
+
+  <!-- Input: definitions -->
+  <g filter="url(#sh)">
+    <rect x="20" y="78" width="128" height="96" rx="8" fill="#fff" stroke="#c9c6bd" stroke-width="1"/>
+    <rect x="20" y="78" width="128" height="22" rx="8" fill="#7a848f"/>
+    <rect x="20" y="92" width="128" height="8" fill="#7a848f"/>
+  </g>
+  <text x="84" y="93" text-anchor="middle" font-size="10" fill="#fff" font-weight="700">INPUT</text>
+  <text x="84" y="118" text-anchor="middle" font-size="11" fill="#22272e" font-weight="600">Genre</text>
+  <text x="84" y="132" text-anchor="middle" font-size="11" fill="#22272e" font-weight="600">definitions</text>
+  <text x="84" y="152" text-anchor="middle" font-size="9" fill="#5c6672">broad + specific</text>
+  <text x="84" y="164" text-anchor="middle" font-size="9" fill="#5c6672">(English)</text>
+
+  <!-- Input: text -->
+  <g filter="url(#sh)">
+    <rect x="20" y="188" width="128" height="56" rx="8" fill="#fff" stroke="#c9c6bd" stroke-width="1"/>
+    <rect x="20" y="188" width="128" height="22" rx="8" fill="#7a848f"/>
+    <rect x="20" y="202" width="128" height="8" fill="#7a848f"/>
+  </g>
+  <text x="84" y="203" text-anchor="middle" font-size="10" fill="#fff" font-weight="700">INPUT</text>
+  <text x="84" y="224" text-anchor="middle" font-size="11" fill="#22272e" font-weight="600">Arabic text</text>
+  <text x="84" y="238" text-anchor="middle" font-size="9" fill="#5c6672">id + text</text>
+
+  <!-- Anchor generation -->
+  <g filter="url(#sh)">
+    <rect x="178" y="88" width="140" height="116" rx="8" fill="#fff" stroke="#3F5A74" stroke-width="1.2"/>
+    <rect x="178" y="88" width="140" height="24" rx="8" fill="#3F5A74"/>
+    <rect x="178" y="104" width="140" height="8" fill="#3F5A74"/>
+  </g>
+  <text x="248" y="105" text-anchor="middle" font-size="10" fill="#fff" font-weight="700">STAGE 0</text>
+  <text x="248" y="128" text-anchor="middle" font-size="11.5" fill="#22272e" font-weight="700">Anchor generation</text>
+  <text x="248" y="146" text-anchor="middle" font-size="10.5" fill="#3F5A74" font-weight="600">GPT-4o</text>
+  <text x="248" y="162" text-anchor="middle" font-size="9" fill="#5c6672">persona + boundary</text>
+  <text x="248" y="174" text-anchor="middle" font-size="9" fill="#5c6672">QA filter · cached once</text>
+  <text x="248" y="196" text-anchor="middle" font-size="8.5" fill="#B3843A" font-weight="600">24 anchors / genre</text>
+
+  <!-- Embed + retrieve -->
+  <g filter="url(#sh)">
+    <rect x="348" y="88" width="140" height="116" rx="8" fill="#fff" stroke="#3F5A74" stroke-width="1.2"/>
+    <rect x="348" y="88" width="140" height="24" rx="8" fill="#3F5A74"/>
+    <rect x="348" y="104" width="140" height="8" fill="#3F5A74"/>
+  </g>
+  <text x="418" y="105" text-anchor="middle" font-size="10" fill="#fff" font-weight="700">STAGE 1</text>
+  <text x="418" y="128" text-anchor="middle" font-size="11.5" fill="#22272e" font-weight="700">Embed + retrieve</text>
+  <text x="418" y="146" text-anchor="middle" font-size="10.5" fill="#3F5A74" font-weight="600">BGE-M3</text>
+  <text x="418" y="162" text-anchor="middle" font-size="9" fill="#5c6672">dense cosine similarity</text>
+  <text x="418" y="174" text-anchor="middle" font-size="9" fill="#5c6672">mean top-3 anchors</text>
+  <text x="418" y="196" text-anchor="middle" font-size="8.5" fill="#5c6672">score per genre</text>
+
+  <!-- Decision diamond area -->
+  <g filter="url(#sh)">
+    <polygon points="548,146 608,116 668,146 608,176" fill="#fff" stroke="#B3843A" stroke-width="1.3"/>
+  </g>
+  <text x="608" y="138" text-anchor="middle" font-size="9.5" fill="#22272e" font-weight="600">margin</text>
+  <text x="608" y="150" text-anchor="middle" font-size="9.5" fill="#22272e" font-weight="600">e 0.04?</text>
+
+  <!-- Anchor-only path -->
+  <g filter="url(#sh)">
+    <rect x="708" y="68" width="130" height="72" rx="8" fill="#f4f8f4" stroke="#4a7c59" stroke-width="1.2"/>
+  </g>
+  <text x="773" y="90" text-anchor="middle" font-size="10" fill="#4a7c59" font-weight="700">ANCHOR-ONLY</text>
+  <text x="773" y="106" text-anchor="middle" font-size="9.5" fill="#22272e">accept top genre</text>
+  <text x="773" y="120" text-anchor="middle" font-size="9" fill="#5c6672">~25% · no API call</text>
+  <text x="773" y="132" text-anchor="middle" font-size="8.5" fill="#5c6672">high confidence</text>
+
+  <!-- LLM path -->
+  <g filter="url(#sh)">
+    <rect x="708" y="158" width="130" height="88" rx="8" fill="#fff" stroke="#3F5A74" stroke-width="1.2"/>
+    <rect x="708" y="158" width="130" height="22" rx="8" fill="#3F5A74"/>
+    <rect x="708" y="172" width="130" height="8" fill="#3F5A74"/>
+  </g>
+  <text x="773" y="173" text-anchor="middle" font-size="10" fill="#fff" font-weight="700">STAGE 2</text>
+  <text x="773" y="196" text-anchor="middle" font-size="11" fill="#22272e" font-weight="700">LLM adjudication</text>
+  <text x="773" y="212" text-anchor="middle" font-size="10" fill="#3F5A74" font-weight="600">GPT-5</text>
+  <text x="773" y="226" text-anchor="middle" font-size="9" fill="#5c6672">choose 1 of top-3</text>
+  <text x="773" y="238" text-anchor="middle" font-size="9" fill="#5c6672">defs + nearest anchors</text>
+
+  <!-- Output -->
+  <g filter="url(#sh)">
+    <rect x="878" y="108" width="130" height="76" rx="8" fill="#fff" stroke="#c9c6bd" stroke-width="1"/>
+    <rect x="878" y="108" width="130" height="22" rx="8" fill="#7a848f"/>
+    <rect x="878" y="122" width="130" height="8" fill="#7a848f"/>
+  </g>
+  <text x="943" y="123" text-anchor="middle" font-size="10" fill="#fff" font-weight="700">OUTPUT</text>
+  <text x="943" y="146" text-anchor="middle" font-size="11" fill="#22272e" font-weight="600">(broad, specific)</text>
+  <text x="943" y="162" text-anchor="middle" font-size="9" fill="#5c6672">hierarchical label</text>
+  <text x="943" y="176" text-anchor="middle" font-size="9" fill="#5c6672">per text id</text>
+
+  <!-- Metric box -->
+  <g filter="url(#sh)">
+    <rect x="1040" y="118" width="140" height="56" rx="8" fill="#f3e9d6" stroke="#B3843A" stroke-width="1.2"/>
+  </g>
+  <text x="1110" y="138" text-anchor="middle" font-size="9" fill="#6b4d1c" font-weight="700">EVALUATION</text>
+  <text x="1110" y="154" text-anchor="middle" font-size="10.5" fill="#22272e" font-weight="600">Hierarchical</text>
+  <text x="1110" y="168" text-anchor="middle" font-size="10.5" fill="#22272e" font-weight="600">Macro-F1</text>
+
+  <!-- Main arrows -->
+  <line x1="148" y1="126" x2="174" y2="126" stroke="#3F5A74" stroke-width="1.3" marker-end="url(#arr)"/>
+  <line x1="148" y1="216" x2="318" y2="216" stroke="#5c6672" stroke-width="1.1" marker-end="url(#arr-g)"/>
+  <line x1="84" y1="174" x2="84" y2="186" stroke="#5c6672" stroke-width="1"/>
+  <line x1="84" y1="186" x2="318" y2="186" stroke="#5c6672" stroke-width="1"/>
+  <line x1="318" y1="186" x2="318" y2="216" stroke="#5c6672" stroke-width="1"/>
+  <line x1="318" y1="146" x2="344" y2="146" stroke="#3F5A74" stroke-width="1.3" marker-end="url(#arr)"/>
+  <line x1="488" y1="146" x2="544" y2="146" stroke="#3F5A74" stroke-width="1.3" marker-end="url(#arr)"/>
+  <line x1="638" y1="130" x2="704" y2="104" stroke="#4a7c59" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="638" y1="162" x2="704" y2="198" stroke="#3F5A74" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="838" y1="104" x2="874" y2="132" stroke="#4a7c59" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="838" y1="202" x2="874" y2="152" stroke="#3F5A74" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="1008" y1="146" x2="1036" y2="146" stroke="#3F5A74" stroke-width="1.2" marker-end="url(#arr)"/>
+
+  <!-- yes/no labels -->
+  <text x="676" y="108" font-size="9" fill="#4a7c59" font-weight="600">yes</text>
+  <text x="676" y="178" font-size="9" fill="#3F5A74" font-weight="600">no / gate</text>
+
+  <!-- cache annotation -->
+  <rect x="178" y="54" width="200" height="22" rx="11" fill="#f3e9d6" stroke="#B3843A" stroke-width="1"/>
+  <text x="278" y="69" text-anchor="middle" font-size="9" fill="#6b4d1c" font-weight="600">cached  zero cost at inference</text>
+  <line x1="248" y1="76" x2="248" y2="86" stroke="#B3843A" stroke-width="1" stroke-dasharray="3 2"/>
+
+  <!-- ===== EXAMPLE WALKTHROUGH (y=268..360) ===== -->
+  <rect x="20" y="262" width="1160" height="118" rx="8" fill="#faf9f6" stroke="#e0ddd4" stroke-width="1"/>
+
+  <text x="36" y="282" font-size="10.5" fill="#3F5A74" font-weight="700">Running example (dev set)</text>
+
+  <!-- example text box -->
+  <rect x="36" y="292" width="420" height="34" rx="4" fill="#fff" stroke="#c9c6bd" stroke-width="0.8"/>
+  <text x="44" y="306" font-size="8.5" fill="#5c6672" font-weight="600">Arabic input:</text>
+  <text x="44" y="320" font-size="9.5" fill="#22272e" direction="rtl">«#491 ('D*H*1 B(D CD EB'(D) 9ED CJA JECFFJ 'D*9'ED E9 0DC»</text>
+
+  <!-- step boxes -->
+  <rect x="36" y="334" width="108" height="36" rx="4" fill="#fff" stroke="#3F5A74" stroke-width="0.8"/>
+  <text x="90" y="348" text-anchor="middle" font-size="8" fill="#3F5A74" font-weight="600">` Embed</text>
+  <text x="90" y="360" text-anchor="middle" font-size="8" fill="#5c6672">BGE-M3 vector</text>
+
+  <rect x="156" y="334" width="148" height="36" rx="4" fill="#fff" stroke="#3F5A74" stroke-width="0.8"/>
+  <text x="230" y="348" text-anchor="middle" font-size="8" fill="#3F5A74" font-weight="600">a Retrieve scores</text>
+  <text x="230" y="360" text-anchor="middle" font-size="8" fill="#5c6672">Advice 0.58 · Motiv. 0.52</text>
+
+  <rect x="316" y="334" width="120" height="36" rx="4" fill="#fff" stroke="#B3843A" stroke-width="0.8"/>
+  <text x="376" y="348" text-anchor="middle" font-size="8" fill="#B3843A" font-weight="600">b Confusion gate</text>
+  <text x="376" y="360" text-anchor="middle" font-size="8" fill="#5c6672">Advice ” Motivational</text>
+
+  <rect x="448" y="334" width="148" height="36" rx="4" fill="#fff" stroke="#3F5A74" stroke-width="0.8"/>
+  <text x="522" y="348" text-anchor="middle" font-size="8" fill="#3F5A74" font-weight="600">c GPT-5 prompt</text>
+  <text x="522" y="360" text-anchor="middle" font-size="8" fill="#5c6672">top-3 + defs + anchors</text>
+
+  <rect x="608" y="334" width="148" height="36" rx="4" fill="#f4f8f4" stroke="#4a7c59" stroke-width="0.8"/>
+  <text x="682" y="348" text-anchor="middle" font-size="8" fill="#4a7c59" font-weight="600">d Prediction</text>
+  <text x="682" y="360" text-anchor="middle" font-size="8" fill="#22272e" font-weight="600">Advice Columns</text>
+
+  <rect x="768" y="334" width="148" height="36" rx="4" fill="#fff" stroke="#c9c6bd" stroke-width="0.8"/>
+  <text x="842" y="348" text-anchor="middle" font-size="8" fill="#5c6672" font-weight="600">Gold label</text>
+  <text x="842" y="360" text-anchor="middle" font-size="8" fill="#22272e" font-weight="600">Advice Columns </text>
+
+  <!-- example flow arrows -->
+  <line x1="144" y1="352" x2="152" y2="352" stroke="#5c6672" stroke-width="1" marker-end="url(#arr-g)"/>
+  <line x1="304" y1="352" x2="312" y2="352" stroke="#5c6672" stroke-width="1" marker-end="url(#arr-g)"/>
+  <line x1="436" y1="352" x2="444" y2="352" stroke="#5c6672" stroke-width="1" marker-end="url(#arr-g)"/>
+  <line x1="596" y1="352" x2="604" y2="352" stroke="#5c6672" stroke-width="1" marker-end="url(#arr-g)"/>
+  <line x1="756" y1="352" x2="764" y2="352" stroke="#5c6672" stroke-width="1" marker-end="url(#arr-g)"/>
+
+  <!-- rationale -->
+  <text x="930" y="348" font-size="8.5" fill="#5c6672">Personal question + «CJA»</text>
+  <text x="930" y="360" font-size="8.5" fill="#5c6672">’ advice-seeking, not general motivation</text>
+
+  <!-- caption -->
+  <text x="20" y="400" font-size="11" fill="#22272e" font-style="italic">
+    <tspan font-weight="700" font-style="normal">Figure 1:</tspan>
+    SynAnchor pipeline. Genre knowledge is derived at run time from definitions (no task-specific training).
+    Anchors are generated once and cached; BGE-M3 retrieves the nearest genres; ambiguous cases are resolved by GPT-5.
+  </text>
+</svg>
