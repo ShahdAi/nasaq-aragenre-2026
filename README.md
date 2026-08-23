@@ -131,12 +131,3 @@ task:
 }
 ```
 
-## License
-
-Released under the [MIT License](LICENSE).
-
-## Acknowledgments
-
-Built on [BGE-M3](https://huggingface.co/BAAI/bge-m3) for multilingual embeddings
-and the OpenAI API for anchor generation and adjudication. Thanks to the AraGenre
-2026 organizers for the shared task.
