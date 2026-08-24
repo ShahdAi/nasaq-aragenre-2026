@@ -1,0 +1,19 @@
+% Include in your LaTeX paper (ACL / ArabicNLP style)
+% Place synanchor_pipeline_paper.pdf in figures/
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/synanchor_pipeline_paper.pdf}
+  \caption{SynAnchor pipeline for zero-shot Arabic genre classification.
+  Genre knowledge is derived at run time from English definitions without
+  task-specific training. GPT-4o generates diverse Arabic anchor texts once
+  per genre inventory (persona + boundary examples, QA-filtered, cached).
+  BGE-M3 embeds each input and scores every genre by mean cosine similarity
+  to its three nearest anchors. When the top genre is well separated
+  (margin $\geq 0.04$), the label is accepted without an API call ($\sim$25\%);
+  otherwise GPT-5 adjudicates among the three globally nearest candidates,
+  each shown with its definition and nearest anchors. The running example
+  illustrates the confusion-pair gate for \textit{Advice Columns} vs.\
+  \textit{Motivational Writing}.}
+  \label{fig:synanchor}
+\end{figure*}
